@@ -1,7 +1,7 @@
 # Maintainer: Hao Long <aur@esd.cc>
 
 pkgname=byte
-pkgver=0.4.2
+pkgver=v1.0.0
 pkgrel=1
 pkgdesc="A Music Player designed for elementary OS"
 arch=("x86_64")
@@ -15,7 +15,7 @@ depends=("elementary-icon-theme"
 makedepends=("meson"
              "vala")
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/alainm23/byte/archive/${pkgver}.tar.gz")
-sha256sums=('ea70db7a30f4a6bd4f252016f7cb8359d5b0c250a315ee5cce53e79bc0be055c')
+sha256sums=('0c37aa728b5b4413d4b2226b156ee8032b96bdaacf95fb1aef581561e257a164')
 
 build() {
   cd ${pkgname}-${pkgver}

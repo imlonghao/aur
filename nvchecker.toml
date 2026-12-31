@@ -6,6 +6,7 @@ newver = "/tmp/newver"
 source = "github"
 github = "alainm23/byte"
 use_latest_release = true
+prefix = "v"
 
 [chisel-tunnel]
 source = "github"
